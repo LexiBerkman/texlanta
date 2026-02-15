@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Texlanta Hat Concept</title>
+    <style>
+      :root {
+        --blue: #002a7f;
+        --red: #c8132f;
+        --white: #f5f6f8;
+        --ink: #11162a;
+      }
+
+      * { box-sizing: border-box; }
+
+      body {
+        margin: 0;
+        font-family: "Avenir Next", "Helvetica Neue", Arial, sans-serif;
+        color: var(--ink);
+        background:
+          radial-gradient(70vw 40vh at -10% -10%, rgba(0, 42, 127, 0.12), transparent 65%),
+          radial-gradient(50vw 40vh at 100% 120%, rgba(200, 19, 47, 0.1), transparent 60%),
+          #eef1f7;
+        min-height: 100vh;
+      }
+
+      .wrap {
+        width: min(1100px, 92vw);
+        margin: 0 auto;
+        padding: clamp(1.2rem, 3.2vw, 2.5rem) 0 clamp(2rem, 4vw, 3rem);
+      }
+
+      .head {
+        display: grid;
+        gap: 0.4rem;
+        margin-bottom: 1rem;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 4rem);
+        text-transform: uppercase;
+        letter-spacing: 0.11em;
+        font-weight: 800;
+      }
+
+      .sub {
+        margin: 0;
+        color: #3c445e;
+        font-size: clamp(1rem, 2vw, 1.2rem);
+      }
+
+      .stage {
+        background: white;
+        border-radius: 24px;
+        box-shadow: 0 25px 60px rgba(15, 24, 49, 0.14);
+        padding: clamp(1rem, 2.5vw, 1.8rem);
+      }
+
+      .hat {
+        width: 100%;
+        aspect-ratio: 16 / 9;
+        display: block;
+      }
+
+      .meta {
+        margin-top: 1rem;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.6rem;
+      }
+
+      .chip {
+        display: inline-block;
+        padding: 0.35rem 0.7rem;
+        border-radius: 999px;
+        border: 1.5px solid #d6dbea;
+        background: #f8f9fc;
+        font-size: 0.78rem;
+        text-transform: uppercase;
+        letter-spacing: 0.07em;
+        font-weight: 700;
+      }
+
+      .chip.sw-blue { border-color: rgba(0,42,127,.25); }
+      .chip.sw-red { border-color: rgba(200,19,47,.25); }
+      .chip.sw-white { border-color: #d8dbe4; }
+
+      @media (max-width: 760px) {
+        .stage { border-radius: 16px; }
+      }
+    </style>
+  </head>
+  <body>
+    <main class="wrap">
+      <header class="head">
+        <h1>Texlanta Trucker Hat</h1>
+        <p class="sub">Refined Concept A: navy front, white mesh, red bill, Texlanta flag patch.</p>
+      </header>
+
+      <section class="stage" aria-label="Texlanta hat concept">
+        <svg class="hat" viewBox="0 0 1200 675" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Single Texlanta trucker hat mockup">
+          <defs>
+            <linearGradient id="crownShade" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0%" stop-color="#0a3a9d"/>
+              <stop offset="100%" stop-color="#002a7f"/>
+            </linearGradient>
+            <linearGradient id="billShade" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#db1a3c"/>
+              <stop offset="100%" stop-color="#b7102c"/>
+            </linearGradient>
+            <filter id="soft" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="18" stdDeviation="18" flood-color="#0d1737" flood-opacity="0.2"/>
+            </filter>
+            <clipPath id="frontPanelClip">
+              <path d="M234 409C234 264 345 178 503 178C642 178 743 255 774 377L789 425H237L234 409Z"/>
+            </clipPath>
+          </defs>
+
+          <ellipse cx="570" cy="535" rx="350" ry="52" fill="rgba(14,22,42,0.10)"/>
+
+          <path d="M234 409C234 264 345 178 503 178C642 178 743 255 774 377L789 425H237L234 409Z" fill="url(#crownShade)" filter="url(#soft)"/>
+
+          <path d="M774 377L942 418C972 426 986 458 972 484C962 503 938 513 912 506L796 476L774 377Z" fill="#f3f4f7" filter="url(#soft)"/>
+
+          <g fill="rgba(0,42,127,0.28)">
+            <circle cx="842" cy="432" r="5"/><circle cx="868" cy="438" r="5"/><circle cx="894" cy="444" r="5"/><circle cx="920" cy="450" r="5"/>
+            <circle cx="850" cy="460" r="5"/><circle cx="876" cy="466" r="5"/><circle cx="902" cy="472" r="5"/><circle cx="928" cy="478" r="5"/>
+          </g>
+
+          <path d="M274 425H820C882 425 928 463 928 507C928 524 914 535 888 535H392C311 535 249 486 229 425Z" fill="url(#billShade)" filter="url(#soft)"/>
+
+          <g clip-path="url(#frontPanelClip)">
+            <rect x="426" y="250" width="230" height="170" rx="12" fill="#ffffff" stroke="#d9dce6" stroke-width="5"/>
+            <rect x="426" y="250" width="90" height="170" fill="#002a7f"/>
+            <rect x="516" y="335" width="140" height="85" fill="#c8132f"/>
+
+            <g transform="translate(443 286) scale(0.23)">
+              <path d="M210 407C191 388 163 374 136 354C93 322 66 274 66 223C66 142 128 84 210 84C292 84 354 142 354 223C354 274 327 322 284 354C257 374 229 388 210 407Z" fill="white"/>
+              <path d="M210 114C183 132 164 158 154 186C149 164 154 141 167 122C178 106 193 94 210 90C230 86 248 92 262 103C243 102 225 106 210 114Z" fill="#002a7f"/>
+              <path d="M220 90C216 66 208 48 195 32C188 23 191 12 202 12C214 12 222 22 226 38C231 55 229 73 220 90Z" fill="white"/>
+              <path d="M221 92C221 92 246 43 300 34C349 26 389 49 389 49C389 49 355 95 307 104C259 114 221 92 221 92Z" fill="white"/>
+            </g>
+          </g>
+
+          <path d="M256 422C262 320 343 219 506 219" stroke="rgba(255,255,255,0.33)" stroke-width="7" fill="none"/>
+          <path d="M514 422L504 201" stroke="rgba(255,255,255,0.2)" stroke-width="4"/>
+        </svg>
+
+        <div class="meta">
+          <span class="chip sw-blue">Navy Front</span>
+          <span class="chip sw-white">White Mesh</span>
+          <span class="chip sw-red">Red Bill</span>
+          <span class="chip">Woven Flag Patch</span>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
